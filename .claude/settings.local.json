@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast, sys; [ast.parse\\(open\\(f\\).read\\(\\)\\) or print\\(f'OK: {f}'\\) for f in ['main.py','config.py','modules/subdomain.py','modules/httpprobe.py','modules/portscan.py','modules/crawler.py','modules/techdetect.py','modules/reporter.py']]\")",
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)"
+    ]
+  }
+}
